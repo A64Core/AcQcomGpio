@@ -7,7 +7,7 @@
   <key>CFBundleExecutable</key>
   <string>AcQcomGpio</string>
   <key>CFBundleIdentifier</key>
-  <string>com.a64core.driver.AcQcomGpio</string>
+  <string>org.a64core.driver.AcQcomGpio</string>
   <key>CFBundleInfoDictionaryVersion</key>
   <string>6.0</string>
   <key>CFBundleName</key>
@@ -23,13 +23,13 @@
     <key>AcQcomGpio</key>
     <dict>
       <key>CFBundleIdentifier</key>
-      <string>com.a64core.driver.AcQcomGpio</string>
+      <string>org.a64core.driver.AcQcomGpio</string>
       <key>IOClass</key>
       <string>AcQcomGpio</string>
       <key>IONameMatch</key>
       <string>a64core,qcom-tlmm</string>
       <key>IOPersonalityPublisher</key>
-      <string>com.a64core.driver.AcQcomGpio</string>
+      <string>org.a64core.driver.AcQcomGpio</string>
       <key>IOProviderClass</key>
       <string>AppleARMIODevice</string>
     </dict>
