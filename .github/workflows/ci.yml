@@ -27,10 +27,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Install clang-format
+      - name: Install clang-format 23
         run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends clang-format
+          pipx install 'clang-format>=23,<24'
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
       - name: Check code formatting
-        run: make SDK=/dev/null fmt-check
+        run: |
+          clang-format --version
+          make SDK=/dev/null fmt-check
