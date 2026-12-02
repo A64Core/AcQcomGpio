@@ -10,29 +10,7 @@ permissions:
   contents: read
 
 jobs:
-  build:
-    runs-on: macos-latest
-
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Build AcQcomGpio
-        run: make all
-
-  format:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Install clang-format 23
-        run: |
-          pipx install 'clang-format>=23,<24'
-          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
-
-      - name: Check code formatting
-        run: |
-          clang-format --version
-          make SDK=/dev/null fmt-check
+  ci:
+    uses: A64Core/.github/.github/workflows/kext-ci.yml@main
+    with:
+      kext_name: AcQcomGpio
